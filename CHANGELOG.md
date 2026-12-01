@@ -1,5 +1,12 @@
 # CHANGELOG · Mind the Gap
 
+## v27 — Electricidad y resiliencia: el apagón británico de 2019
+- **Lectura nueva**: "Forty-Five Minutes in the Dark", sobre el apagón del 9 de agosto de 2019 en Gran Bretaña (rayo, disparo de Hornsea One y Little Barford, deslastre automático de carga y trenes que necesitaron un técnico). Datos comprobados en el informe y la nota de prensa de Ofgem.
+- **Real British**: 5 vídeos nuevos (6 Minute English sobre electricidad, Learning English from the News sobre solar y eólica frente al carbón, National Grid ESO sobre cómo se opera la red, English at Work 36 y "My Job in F1" con Andrew Shovlin, de Mercedes).
+- **Quick play**: 15 preguntas nuevas con explicación en castellano (6 phrasal verbs, 5 de gramática C1 con inversión y 4 colocaciones).
+- **Work English**: 10 entradas de incidencias y resiliencia (power cut, trip, standby generator, single point of failure, redundancy, fail-safe…).
+- **Speaking**: 5 frases de shadowing para comunicar una incidencia y 2 preguntas nuevas. **Spelling**: 6 palabras.
+
 ## v26 — Nueva estructura, «How you're doing», buscador y reglas para cuando fallas días
 - **Cuatro pestañas** en vez de siete: Today, Practice, Exam y Phrasebook. Practice agrupa todo como el examen (Reading & Use of English, Writing, Listening, Speaking, gramática y vocabulario). Exam junta cómo vas, ritmo, plan semanal (antes escondido en Ajustes), temario, simulacros, hitos, riesgos y estadísticas. La cabecera solo lleva los días activos de la semana, la lupa y Ajustes.
 - **How you're doing** (Exam, con resumen en Today): nota por parte frente a 180 y 190, de dónde sale (simulacro oficial, o práctica de la app marcada con ~ como orientativa), Strong / Borderline / Needs work, la acción concreta para cada parte y el foco de la semana. La práctica se pasa por las tablas oficiales de conversión de Cambridge; las notas de la IA en Writing, igual.

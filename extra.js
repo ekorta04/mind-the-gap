@@ -796,3 +796,103 @@ BANK.spell = BANK.spell.concat([
   {w:"cancelled", s:"Several flights were cancelled.", tip:"British: double l (American: canceled)."},
   {w:"withheld", s:"Payment was withheld until the snags were fixed.", tip:"with + held: two h's together."}
 ]);
+
+/* ===== Iteración semanal · 1 dic 2026 =====
+   Electricidad y resiliencia: el apagón del 9 de agosto de 2019 en Gran Bretaña, incidencias y comunicación en crisis. */
+
+/* Real British: 5 vídeos nuevos (IDs vistos en resultados de búsqueda de YouTube) */
+BANK.real = BANK.real.concat([
+  {yt:"xg7OWeR7tr4", t:"Shocking facts about electricity — 6 Minute English", src:"BBC Learning English", topic:"Engineering", mins:6},
+  {yt:"4pb-2fpRhgg", t:"Solar and wind beat coal for first time — Learning English from the News", src:"BBC Learning English", topic:"Engineering"},
+  {yt:"Tfgeg2aLBq4", t:"How we operate GB's electricity system", src:"National Grid ESO", topic:"Engineering"},
+  {yt:"i5KWMkGsPOk", t:"Working with someone new? — English at Work 36", src:"BBC Learning English", topic:"Work", mins:5},
+  {yt:"K3csPVRJyR0", t:"My Job in F1: Andrew Shovlin", src:"Mercedes-AMG F1", topic:"F1"}
+]);
+
+/* Reading: ingeniería eléctrica y resiliencia */
+BANK.reading = BANK.reading.concat([
+ {id:"r-blackout-2019", topic:"Engineering", title:"Forty-Five Minutes in the Dark", mins:4,
+  body:`At 16:52 on Friday 9 August 2019, a bolt of lightning struck a 400-kilovolt transmission line north of London. On its own, this was hardly news. Lines are hit by lightning all the time, and the protection equipment did precisely what it was designed to do, clearing the fault in less than a tenth of a second. What followed, however, cut off power to more than a million customers and left thousands of commuters stranded in the middle of the Friday rush hour.
+
+Within seconds, two large generators ran into trouble. The Hornsea One offshore wind farm, which had been producing almost 800 megawatts, slashed its output to just 62, while units at the Little Barford gas-fired power station tripped one after another. Smaller generators connected to local networks also dropped off, their protection settings interpreting the disturbance as a reason to disconnect. The system operator had been holding enough reserve to cover the loss of 1,000 megawatts. The combined losses comfortably exceeded it.
+
+With supply suddenly falling short of demand, the frequency of the grid, normally kept close to 50 hertz, began to slide. Once it dipped below 48.8 hertz, an automatic safety scheme kicked in, shedding around five per cent of demand so that the rest of the system would not collapse. It was a blunt instrument, but it did its job: the frequency was back to normal within five minutes, and every customer had been reconnected within 45.
+
+For many travellers, though, the disruption dragged on for hours. Dozens of modern trains run by Govia Thameslink Railway shut themselves down when the frequency fell, and 22 of them could only be restarted once a technician had reached them in person. Services into King's Cross and St Pancras were thrown into disarray, and hundreds of trains were cancelled.
+
+The regulator, Ofgem, found no failure by the system operator that had contributed to the outage, but it did question whether the security standards themselves were adequate. The owners of Hornsea One and Little Barford each agreed to pay £4.5 million, and a distribution company paid a further £1.5 million for reconnecting customers before it had been told to — £10.5 million in all.
+
+For anyone responsible for critical installations, the episode is a sobering reminder. Nobody did anything outrageous; each system simply behaved as it had been configured. The trouble lay in how those settings interacted under stress. It is worth asking, then, what your own standby generators, fire panels and compressors would actually do if the supply wobbled — and whether anyone has ever checked.`,
+  gloss:{"a bolt of lightning":"un rayo","clearing the fault":"despejando la falta (eliminando el cortocircuito)","stranded":"tirados, atrapados sin poder seguir","slashed":"recortó drásticamente","tripped":"dispararon (saltaron las protecciones)","dropped off":"se desconectaron","falling short of":"sin llegar a cubrir","to slide":"bajar poco a poco","kicked in":"entró en funcionamiento","shedding":"deslastrando (desconectando carga)","a blunt instrument":"un método tosco, poco fino","dragged on":"se alargó","thrown into disarray":"sumidos en el caos","sobering":"que hace reflexionar","outrageous":"escandaloso, disparatado","wobbled":"fluctuó, tembló"},
+  q:[
+   {q:"Why does the writer say the lightning strike 'was hardly news'?", o:["Because it happened late on a Friday","Because lines are often struck and the protection worked as intended","Because nobody noticed it at the time","Because the media were focused on the trains"], a:1, why:"'Lines are hit by lightning all the time' y la protección despejó la falta: el rayo en sí no fue lo grave."},
+   {q:"Why did the automatic scheme disconnect around five per cent of demand?", o:["To punish the generators that had tripped","To prevent the whole system from collapsing","To save money during the rush hour","Because the trains were using too much power"], a:1, why:"'so that the rest of the system would not collapse': se sacrifica una parte para salvar el conjunto."},
+   {q:"What made the rail disruption last much longer than the power cut?", o:["The stations had no backup lighting","Many trains needed a technician on site before they could restart","The line was damaged by the lightning","Thameslink had run out of drivers"], a:1, why:"22 trenes solo podían rearrancarse cuando llegaba un técnico en persona."},
+   {q:"What is the main lesson the writer draws in the final paragraph?", o:["Lightning protection should be improved","Regulators should fine companies more heavily","Problems can arise from how correctly configured systems interact, so this should be checked","Wind farms are less reliable than gas power stations"], a:2, why:"'each system simply behaved as it had been configured. The trouble lay in how those settings interacted'."}
+  ]}
+]);
+BANK.sources["r-blackout-2019"] = [
+  {t:"Ofgem — 9 August 2019 power outage report (January 2020): 16:52, lightning on the Eaton Socon–Wymondley 400kV line cleared in 80 ms, Hornsea 1 from 799MW to 62MW, Little Barford, reserve for a 1,000MW loss, LFDD below 48.8Hz (~5% of demand), 1.15 million customers, supplies restored within 45 minutes, 22 trains reset by a technician, ESO not at fault, review of standards", u:"https://www.ofgem.gov.uk/system/files/docs/2020/01/9_august_2019_power_outage_report.pdf"},
+  {t:"Ofgem — Companies pay £10.5 million over 9 August power cut (Hornsea One £4.5m, RWE £4.5m, UK Power Networks £1.5m for reconnecting customers early)", u:"https://ofgem.gov.uk/publications/companies-pay-ps105-million-over-9-august-power-cut"},
+  {t:"Ofgem — Investigation into 9 August 2019 power outage", u:"https://www.ofgem.gov.uk/publications/investigation-9-august-2019-power-outage"}
+];
+
+/* Quick play: phrasal verbs, gramática C1 y colocaciones (con explicación en castellano) */
+BANK.pv = BANK.pv.concat([
+  {s:"When the mains failed, the standby generator ___ within ten seconds.", o:["cut in","cut out","cut off","cut up"], a:0, why:"cut in = (an engine or system) start working automatically.", es:"cut in = arrancar o entrar en funcionamiento automáticamente (un generador, un motor)."},
+  {s:"Supply was ___ to over a million customers to protect the rest of the grid.", o:["cut off","cut out","cut down","cut back"], a:0, why:"cut off = disconnect a supply (power, water, gas).", es:"cut off = cortar el suministro (luz, agua, gas) o dejar a alguien aislado."},
+  {s:"It took the electricians all morning to ___ the fault to a corroded terminal.", o:["track down","track off","run down","find over"], a:0, why:"track down = find after a search.", es:"track down = localizar algo o a alguien tras buscarlo (una avería, un proveedor)."},
+  {s:"We'll have to ___ the old wiring before the new distribution board goes in.", o:["rip out","rip off","tear up","pull off"], a:0, why:"rip out = remove forcefully (fittings, cables).", es:"rip out = arrancar, desmontar a lo bruto (instalaciones viejas). 'Rip off' = timar."},
+  {s:"The site manager ___ the contractor for leaving the panel open overnight.", o:["told off","told on","spoke off","told out"], a:0, why:"tell someone off = criticise them angrily for something they did.", es:"tell someone off = echar la bronca, regañar a alguien. 'Tell on' = chivarse."},
+  {s:"Before the shutdown, I'll ___ the isolation sequence with the whole team.", o:["run through","run over","run into","run down"], a:0, why:"run through = explain or rehearse quickly.", es:"run through = repasar, explicar paso a paso (un plan, un procedimiento) antes de hacerlo."}
+]);
+BANK.gram = BANK.gram.concat([
+  {s:"Not until the frequency had recovered ___ reconnecting customers.", o:["did the operators start","the operators started","had the operators start","the operators did start"], a:0, why:"Not until + clause + inversion in the main clause.", es:"Not until… + inversión (did + sujeto + verbo): no fue hasta que… cuando empezaron."},
+  {s:"Had the reserve been larger, fewer customers ___ their supply.", o:["would have lost","would lose","had lost","will have lost"], a:0, why:"Inverted third conditional: Had + subject + past participle → would have + pp.", es:"Had… = If… had (tercera condicional sin 'if'). Resultado pasado: would have lost."},
+  {s:"It's high time we ___ the protection settings on the older generators.", o:["reviewed","review","had reviewed","to review"], a:0, why:"It's (high) time + subject + past simple (present meaning).", es:"It's high time we reviewed = ya va siendo hora de que revisemos. Pasado con sentido presente."},
+  {s:"___ the circumstances, the control room responded remarkably well.", o:["Given","Giving","Despite of","Considered"], a:0, why:"Given = taking into account.", es:"Given = teniendo en cuenta, dado/a. Ej.: given the weather, the delay is understandable."},
+  {s:"Under no circumstances ___ the alarm panel without a permit.", o:["should anyone reset","anyone should reset","should reset anyone","anyone resets"], a:0, why:"Negative adverbial at the start → inversion.", es:"Under no circumstances + inversión (should anyone…) = bajo ningún concepto. Muy formal."}
+]);
+BANK.mc = BANK.mc.concat([
+  {s:"The power cut ___ havoc on the rail network that evening.", o:["wreaked","made","did","gave"], a:0, why:"wreak havoc (on) = cause great damage or chaos.", es:"wreak havoc on = causar estragos, sembrar el caos. Pasado: wreaked (no 'wrought' en el uso actual)."},
+  {s:"By six o'clock, traffic around the station had come to a complete ___.", o:["standstill","stoppage","standby","stand"], a:0, why:"come to a standstill = stop completely.", es:"come to a standstill = paralizarse por completo (tráfico, obra, negociación)."},
+  {s:"Protection settings should be kept under ___ review as the network changes.", o:["constant","firm","heavy","strong"], a:0, why:"keep something under constant review.", es:"keep under constant review = revisar de forma continua, no dar nunca por cerrado."},
+  {s:"The companies agreed to pay into a fund rather than ___ formal enforcement action.", o:["face","meet","suffer","bear"], a:0, why:"face action/charges/a fine.", es:"face (enforcement) action = enfrentarse a medidas sancionadoras. También face a fine, face charges."}
+]);
+
+/* Work English: incidencias eléctricas, resiliencia y lecciones aprendidas */
+BANK.work = BANK.work.concat([
+  {t:"a power cut", m:"a period when the electricity supply stops", d:["a reduction in salary","a cable that has been cut on purpose","a cheaper energy tariff"], ex:"The power cut lasted twenty minutes, but the servers stayed up on the UPS.", es:"power cut = apagón, corte de luz (BrE). En AmE se oye más 'power outage'."},
+  {t:"to trip (a breaker)", m:"(of a circuit breaker) to switch off automatically because of a fault", d:["to fall over a cable","to go on a business trip","to test a circuit manually"], ex:"The breaker keeps tripping whenever the compressor starts.", es:"trip = saltar, dispararse (un magnetotérmico o diferencial)."},
+  {t:"a standby generator", m:"a generator that starts automatically if the mains supply fails", d:["a generator waiting to be delivered","a spare part kept in stock","a generator used only for testing"], ex:"The sprinkler pumps are backed up by a standby generator.", es:"standby generator = grupo electrógeno de emergencia."},
+  {t:"a single point of failure", m:"one part whose failure stops the whole system", d:["a small mistake in a report","the main entrance to a site","a person who never makes mistakes"], ex:"That one transformer is a single point of failure for the whole plant.", es:"single point of failure = punto único de fallo: si cae, cae todo."},
+  {t:"built-in redundancy", m:"extra equipment included so that the system keeps working if one part fails", d:["staff who are about to be made redundant","unnecessary paperwork","an oversized budget"], ex:"We've got built-in redundancy: two compressors, each sized for full demand.", es:"redundancy = redundancia (equipos de reserva). Ojo: 'be made redundant' = ser despedido."},
+  {t:"fail-safe", m:"designed to go into a safe state automatically if something goes wrong", d:["guaranteed never to fail","safe only when switched off","tested by an insurer"], ex:"The fire dampers are fail-safe: they close if they lose power.", es:"fail-safe = a prueba de fallos: si falla, queda en posición segura."},
+  {t:"a knock-on effect", m:"an indirect result that spreads to other things", d:["a collision between two vehicles","a sudden bang in a pipe","a successful sales technique"], ex:"The late delivery had a knock-on effect on the whole commissioning programme.", es:"knock-on effect = efecto dominó, repercusión en cadena."},
+  {t:"a false alarm", m:"a warning that turns out to be unnecessary", d:["a broken alarm clock","an alarm that is too quiet","a fire that nobody reported"], ex:"Dust from the works set off a false alarm in block B.", es:"false alarm = falsa alarma. 'Set off an alarm' = hacer saltar una alarma."},
+  {t:"a lessons-learned review", m:"a meeting held after a project or incident to identify what to do differently", d:["a training course for new staff","an exam at the end of a course","a review of salaries"], ex:"We'll hold a lessons-learned review once the outage report is in.", es:"lessons-learned review = reunión de lecciones aprendidas (sin buscar culpables)."},
+  {t:"a fallback plan", m:"an alternative plan to use if the first one fails", d:["a plan to reduce costs","a plan that has been cancelled","a plan for the autumn"], ex:"If the crane doesn't arrive, our fallback plan is to lift the units in on Saturday.", es:"fallback plan = plan B, plan alternativo."}
+]);
+
+/* Speaking: shadowing (comunicar una incidencia) y dos preguntas nuevas */
+BANK.speak.shadow = BANK.speak.shadow.concat([
+  {s:"As things stand, we've restored power to everything except the east wing.", f:"As things stand"},
+  {s:"Just to be on the safe side, I've asked for the panel to be isolated.", f:"to be on the safe side"},
+  {s:"The main knock-on effect is that Thursday's testing will slip by a day.", f:"knock-on effect · slip by a day"},
+  {s:"We haven't got to the bottom of it yet, but we've ruled out the generator.", f:"get to the bottom of · ruled out"},
+  {s:"Bear in mind that the alarm system is running on batteries for now.", f:"Bear in mind"}
+]);
+BANK.speak.prompts = BANK.speak.prompts.concat([
+  {id:"sp-outage", part:"Work scenario", level:"C1", q:"There has just been a two-hour power cut at one of your sites and the standby generator failed to start. Call your client: explain what happened, what you've done so far and what happens next."},
+  {id:"sp-resilience", part:"Discussion", level:"C1", q:"Building in redundancy makes installations more reliable but also more expensive. How should a company decide how much resilience is enough?"}
+]);
+
+/* Spelling */
+BANK.spell = BANK.spell.concat([
+  {w:"lightning", s:"The line was struck by lightning.", tip:"No e: lightning (rayo). 'Lightening' = aclarar, aligerar."},
+  {w:"resilience", s:"The outage tested the resilience of the network.", tip:"-ience at the end: resil-ience."},
+  {w:"auxiliary", s:"The auxiliary supply kept the control room running.", tip:"aux-IL-iary: just one l, and -iary."},
+  {w:"occurred", s:"The fault occurred just before five o'clock.", tip:"Double c AND double r."},
+  {w:"interruption", s:"We apologise for the interruption to your supply.", tip:"inter + ruption: double r."},
+  {w:"voluntary", s:"The companies made voluntary payments.", tip:"-ary at the end, not -ery."}
+]);
