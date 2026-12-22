@@ -896,3 +896,104 @@ BANK.spell = BANK.spell.concat([
   {w:"interruption", s:"We apologise for the interruption to your supply.", tip:"inter + ruption: double r."},
   {w:"voluntary", s:"The companies made voluntary payments.", tip:"-ary at the end, not -ery."}
 ]);
+
+/* ===== Iteración semanal · 22 dic 2026 =====
+   Negocios y F1: el límite presupuestario de la Fórmula 1, control de costes y vocabulario de presupuestos. */
+
+/* Real British: 5 vídeos nuevos (IDs vistos en resultados de búsqueda de YouTube) */
+BANK.real = BANK.real.concat([
+  {yt:"9iO29NsoYWw", t:"Setting an agenda — English at Work 20", src:"BBC Learning English", topic:"Work", mins:5},
+  {yt:"GdGcE_-_T8Y", t:"Is being thrifty a virtue? — 6 Minute English", src:"BBC Learning English", topic:"Business", mins:6},
+  {yt:"GKUfFgo0Q3c", t:"Cost of living — 6 Minute English", src:"BBC Learning English", topic:"Business", mins:6},
+  {yt:"XWc9qN59WbY", t:"My Job in F1: Hywel", src:"Mercedes-AMG F1", topic:"F1"},
+  {yt:"-92KasAITNw", t:"Luke Dandy — Designed to Inspire", src:"Royal Academy of Engineering", topic:"Engineering"}
+]);
+
+/* Reading: negocios y F1 */
+BANK.reading = BANK.reading.concat([
+ {id:"r-f1-costcap", topic:"Business & finance", title:"The Price of Speed", mins:4,
+  body:`For most of Formula 1's history, the surest route to the front of the grid was a bigger chequebook. Wealthy teams could pour money into wind tunnels, simulators and armies of engineers, while smaller outfits scraped by on a fraction of the budget. In 2021, that changed. For the first time, the sport's governing body, the FIA, imposed a limit on how much each team could spend on making its cars go faster.
+
+The cap had been announced in October 2019 at $175 million a year, but it was trimmed during the pandemic, when several teams feared for their survival. It started at $145 million in 2021 and settled at $135 million from 2023. Not everything counts towards it: drivers' salaries, the pay of a team's three highest-earning staff, marketing and travel all sit outside. What it does cover is the spending that shapes performance — designing, building and developing the car.
+
+Rules on paper mean little unless they are policed, and the first set of accounts put the system to the test. Teams had until 31 March 2022 to submit their figures for 2021. Williams missed the deadline and were fined $25,000, while Aston Martin paid $450,000 for a procedural breach. Red Bull, however, became the first team found to have overspent.
+
+According to the FIA, Red Bull's relevant costs exceeded the limit of roughly £118 million by £1.86 million, or 1.6 per cent, which the regulations class as a minor overspend. The team had also submitted figures that wrongly left out or adjusted costs worth £5.6 million. Red Bull maintained it had acted in good faith, and the FIA itself acknowledged that, had a tax credit been treated correctly, the overspend would have been well under half a per cent. Even so, in October 2022 the team agreed to pay a $7 million fine and to accept a ten per cent cut in its permitted wind tunnel and computer simulation work for a year — arguably the harsher penalty, since aerodynamic testing is where lap time is found.
+
+For 2026, the figure has jumped to $215 million. That sounds like a spending spree, but Formula 1 describes the change as roughly neutral overall: a separate limit on capital investment has been scrapped, and depreciation now counts towards the cap instead.
+
+For anyone who manages a budget, the lessons will sound familiar. A spending limit only works if everyone agrees on what counts as a cost, and most disputes arise not over the headline figure but over how individual items are classified. Clear definitions, honest reporting and a reliable audit trail may be dull, but they are what turn a number on a spreadsheet into genuine control.`,
+  gloss:{"chequebook":"talonario (aquí: dinero, capacidad de gasto)","outfits":"equipos (informal)","scraped by":"iban tirando con lo justo","imposed":"impuso","trimmed":"recortado","sit outside":"quedan fuera","policed":"vigilado, controlado","put the system to the test":"pusieron a prueba el sistema","procedural breach":"incumplimiento de procedimiento (formal, no de gasto)","overspent":"gastado de más","left out":"omitido","in good faith":"de buena fe","acknowledged":"reconoció","lap time is found":"se gana tiempo por vuelta","spending spree":"derroche, gastar a lo loco","scrapped":"eliminado, suprimido","depreciation":"amortización","headline figure":"cifra principal, la que sale en los titulares","audit trail":"rastro documental para auditoría"},
+  q:[
+   {q:"What problem was the cost cap mainly designed to address?", o:["Teams spending too much on drivers' salaries","Richer teams buying a performance advantage","The rising cost of tickets for fans","Teams cheating on technical rules"], a:1, why:"El primer párrafo: antes, 'the surest route to the front of the grid was a bigger chequebook'."},
+   {q:"Which of these would count towards the cap, according to the text?", o:["A top driver's salary","A marketing campaign","Developing a new front wing","Flights to a race"], a:2, why:"'What it does cover is the spending that shapes performance — designing, building and developing the car'."},
+   {q:"Why does the writer suggest the wind tunnel reduction was 'arguably the harsher penalty'?", o:["Because it lasted longer than the fine","Because aerodynamic testing is crucial to car performance","Because Red Bull could not afford the fine","Because the FIA rarely imposes fines"], a:1, why:"'since aerodynamic testing is where lap time is found': quitarle túnel de viento le cuesta rendimiento."},
+   {q:"What does the writer see as the main lesson for budget managers?", o:["Limits should be set as high as possible","Fines are more effective than other penalties","Agreeing how costs are classified matters more than the headline figure","Spreadsheets should be replaced by audits"], a:2, why:"'most disputes arise not over the headline figure but over how individual items are classified'."}
+  ]}
+]);
+BANK.sources["r-f1-costcap"] = [
+  {t:"FIA — Red Bull Racing public summary of the Accepted Breach Agreement (26 Oct 2022): 2021 cap £118,036,000, overspend £1,864,000 (1.6%, minor breach), £5,607,000 of costs inaccurately excluded or adjusted, US$7m penalty, 10% cut in wind tunnel and CFD limits for 12 months", u:"https://www.fia.com/sites/default/files/rbr_public_summary_aba_-_article_6.32_1.pdf"},
+  {t:"Formula 1 — Red Bull enter an Accepted Breach Agreement with FIA (28 Oct 2022): notional tax credit, overspend would have been 0.37% if treated correctly", u:"https://www.formula1.com/en/latest/article/red-bull-enter-agreement-with-fia-over-breach-of-2021-financial-regulations.2ccVAHxnUpChqHSIDGMXmg"},
+  {t:"Formula 1 — Timeline of the cost cap story: announced 31 Oct 2019 at $175m, reduced in May 2020, reporting deadline 31 March 2022, Williams $25,000, Aston Martin $450,000", u:"https://www.formula1.com/en/latest/article/timeline-how-the-fia-cost-cap-story-unfolded.6yAhD5hKoRuUTqhU1wYuGY"},
+  {t:"Formula 1 — Explained: what is the F1 cost cap and why has it gone up? ($145m in 2021, $135m from 2023, $215m in 2026, exclusions, capex cap scrapped, depreciation added)", u:"https://www.formula1.com/en/latest/article/explained-what-is-the-f1-cost-cap-and-why-has-it-gone-up.2tYtDIe5SbE5utjThctBT3"},
+  {t:"FIA — 2026 Formula 1 Financial Regulations (Section D, F1 teams)", u:"https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_d_financial_regulations_-_f1_teams_iss_04_-_2025-12-10_0.pdf"}
+];
+
+/* Quick play: phrasal verbs, gramática C1 y colocaciones de presupuestos (con explicación en castellano) */
+BANK.pv = BANK.pv.concat([
+  {s:"We'll have to ___ overtime if we want to finish within budget.", o:["rein in","reign in","rain in","rein out"], a:0, why:"rein in = control or limit (spending, costs).", es:"rein in = frenar, controlar (gastos). Se escribe 'rein' (rienda), no 'reign' (reinado)."},
+  {s:"Smaller teams were barely ___ on a fraction of the leaders' budget.", o:["scraping by","scraping off","scraping out","scraping over"], a:0, why:"scrape by = manage to survive with very little money.", es:"scrape by = ir tirando, sobrevivir con lo justo (de dinero o recursos)."},
+  {s:"The client refused to ___ £40,000 for a second survey.", o:["shell out","shell off","shell up","shell over"], a:0, why:"shell out = pay (usually reluctantly, a lot of money).", es:"shell out = soltar, apoquinar dinero (a disgusto). Informal."},
+  {s:"By March we had ___ nearly £15,000 in hire charges for the scaffolding.", o:["racked up","racked out","racked off","racked down"], a:0, why:"rack up = accumulate (costs, points, debts).", es:"rack up = acumular (gastos, deudas, puntos, victorias)."},
+  {s:"We're trying to ___ some of the money we overpaid the subcontractor.", o:["claw back","claw off","claw out","claw up"], a:0, why:"claw back = recover money with effort.", es:"claw back = recuperar dinero (con esfuerzo), p. ej. un pago indebido o una subvención."}
+]);
+BANK.gram = BANK.gram.concat([
+  {s:"The team is reported ___ the limit by 1.6 per cent.", o:["to have exceeded","to exceed","having exceeded","that it exceeded"], a:0, why:"Reporting passive + perfect infinitive for a past action.", es:"is reported to have + participio = se informa de que (algo pasado) ocurrió. Ej.: is said to have left."},
+  {s:"___ the bigger teams disliked it, the cap has clearly made the sport healthier.", o:["Much as","As much","Much though","So much as"], a:0, why:"Much as = although (emphatic, formal).", es:"Much as = por mucho que, aunque. Ej.: Much as I like him, he's wrong."},
+  {s:"___ you plan, some costs will always slip through the net.", o:["However carefully","How carefully","Whatever carefully","However careful"], a:0, why:"However + adverb + subject + verb = no matter how.", es:"However carefully you plan = por muy bien que planifiques. However + adverbio/adjetivo."},
+  {s:"I'd rather we ___ the figures before the auditors arrive, not after.", o:["checked","check","had checked","to check"], a:0, why:"would rather + subject + past simple (present/future meaning).", es:"I'd rather we checked = prefiero que revisemos. Con otro sujeto, pasado con sentido presente."},
+  {s:"So tight ___ that some teams now employ full-time cost controllers.", o:["are the rules","the rules are","do the rules","the rules be"], a:0, why:"So + adjective at the start → inversion (verb + subject).", es:"So tight are the rules that… = tan estrictas son las normas que… Inversión enfática, muy formal."}
+]);
+BANK.mc = BANK.mc.concat([
+  {s:"A $7 million fine is a drop in the ___ for a team with that budget.", o:["ocean","sea","bucket","river"], a:0, why:"a drop in the ocean = a very small amount compared with what is needed.", es:"a drop in the ocean = una gota en el océano, una cantidad insignificante (BrE; AmE: in the bucket)."},
+  {s:"The FIA found that the team had ___ a breach of the financial regulations.", o:["committed","made","done","performed"], a:0, why:"commit a breach/an offence/a crime.", es:"commit a breach = cometer un incumplimiento. También commit an offence, commit fraud."},
+  {s:"The new allowance sounds generous, but overall it is broadly cost-___.", o:["neutral","equal","balanced","even"], a:0, why:"cost-neutral = neither increasing nor reducing total costs.", es:"cost-neutral = sin coste neto adicional: lo que sube por un lado se compensa por otro."},
+  {s:"Until the year end, we need to keep a tight ___ on discretionary spending.", o:["rein","grip","hold","lid"], a:0, why:"keep a tight rein on = control strictly.", es:"keep a tight rein on = controlar con mano firme (gastos, personas). Ojo: 'rein', no 'reign'."}
+]);
+
+/* Work English: presupuestos y control de costes */
+BANK.work = BANK.work.concat([
+  {t:"a cost overrun", m:"the amount by which actual costs exceed the budget", d:["a payment made too early","a discount for paying on time","a cost that has been cancelled"], ex:"The cost overrun was mainly down to extra scaffolding.", es:"cost overrun = sobrecoste, desviación por encima del presupuesto."},
+  {t:"capex (capital expenditure)", m:"money spent on buying or upgrading long-term assets", d:["money spent on salaries","the cost of a business trip","a fine paid to a regulator"], ex:"Replacing the compressors will come out of next year's capex.", es:"capex = inversión en activos (equipos, instalaciones). Lo opuesto a opex."},
+  {t:"opex (operating expenditure)", m:"the day-to-day costs of running a business or asset", d:["the cost of building a new plant","a one-off bonus","money borrowed from a bank"], ex:"A maintenance contract is opex, not capex.", es:"opex = gastos operativos, del día a día (mantenimiento, energía, personal)."},
+  {t:"a line item", m:"a single entry in a budget or invoice", d:["a queue of customers","a production line","a written warning"], ex:"Testing should be a separate line item, not buried in labour.", es:"line item = partida (una línea concreta del presupuesto o factura)."},
+  {t:"headroom", m:"the amount left available before reaching a limit", d:["a large office","the height of a ceiling only","extra staff on site"], ex:"We've got about £12k of headroom before we hit the cap.", es:"headroom = margen disponible antes de llegar a un límite (de presupuesto, de capacidad)."},
+  {t:"to ring-fence (funds)", m:"to keep money for one purpose so that it cannot be spent on anything else", d:["to build a fence around a site","to cancel a budget","to share money between teams"], ex:"The fire-safety budget is ring-fenced, so it can't be cut.", es:"ring-fence = blindar, reservar dinero para un fin concreto."},
+  {t:"an audit trail", m:"records that show clearly how a decision or payment was made", d:["a path round a factory","a list of auditors","a training programme"], ex:"Keep every approval email: we need a clean audit trail.", es:"audit trail = rastro documental que permite auditar quién aprobó qué y cuándo."},
+  {t:"depreciation", m:"the gradual loss of value of an asset, spread over its useful life", d:["a fall in staff morale","a discount from a supplier","an increase in prices"], ex:"The new chiller will be written down through depreciation over ten years.", es:"depreciation = amortización (contable) o depreciación de un activo."},
+  {t:"retention", m:"a percentage of payment held back until defects have been put right", d:["keeping staff from leaving only","a delay in delivery","a tax on profits"], ex:"The 5% retention will be released at the end of the defects period.", es:"retention = retención de garantía (en contratos de obra). También: retener personal."},
+  {t:"a firm price", m:"a fixed, binding price that will not change", d:["a price for sports tickets","a price that keeps changing","a price paid in cash"], ex:"Once the survey's done, we can give you a firm price rather than a ballpark figure.", es:"firm price = precio cerrado, vinculante (frente a 'ballpark figure', estimación aproximada)."}
+]);
+
+/* Speaking: shadowing (reunión de presupuesto) y dos preguntas nuevas */
+BANK.speak.shadow = BANK.speak.shadow.concat([
+  {s:"We're tracking slightly over budget, but it's nothing we can't absorb.", f:"tracking over budget · absorb"},
+  {s:"Before we commit to that, I'd like to see the costs broken down by phase.", f:"commit to · broken down by"},
+  {s:"In fairness, most of the overspend comes down to the scaffolding.", f:"In fairness · comes down to"},
+  {s:"If we rein in the overtime now, we should land within the contingency.", f:"rein in · land within"},
+  {s:"Let's not lose sight of the fact that the client asked for the extra work.", f:"lose sight of the fact that"}
+]);
+BANK.speak.prompts = BANK.speak.prompts.concat([
+  {id:"sp-overspend", part:"Work scenario", level:"C1", q:"Halfway through a maintenance contract, you are eight per cent over budget. Explain to your finance director why it has happened and what you propose to do about it."},
+  {id:"sp-costcap", part:"Discussion", level:"C1", q:"Formula 1 caps how much teams can spend. Would spending limits make sense in football or in other industries? What could go wrong?"}
+]);
+
+/* Spelling */
+BANK.spell = BANK.spell.concat([
+  {w:"expenditure", s:"Capital expenditure has been frozen until April.", tip:"expend + iture: -diture, not -diteur."},
+  {w:"depreciation", s:"Depreciation now counts towards the cap.", tip:"de-PRE-ci-ation: c, not s."},
+  {w:"aerodynamic", s:"Aerodynamic testing is strictly limited.", tip:"aero- (a-e-r-o), not 'arro-' or 'airo-'."},
+  {w:"inadvertently", s:"Some costs were inadvertently left out.", tip:"in + ad + vert + ently: -ently, not -antly."},
+  {w:"itemise", s:"Please itemise every cost on the invoice.", tip:"British -ise (American: itemize)."},
+  {w:"discrepancy", s:"There's a discrepancy between the two reports.", tip:"-ancy at the end, not -ency."}
+]);

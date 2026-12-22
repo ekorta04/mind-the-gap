@@ -1,5 +1,12 @@
 # CHANGELOG · Mind the Gap
 
+## v28 — Negocios y F1: el límite presupuestario de la Fórmula 1
+- **Lectura nueva**: "The Price of Speed", sobre el cost cap de la F1 (anuncio en 2019, 145 M$ en 2021, 135 M$ desde 2023, 215 M$ en 2026), el exceso de Red Bull en 2021 (1,6 %, multa de 7 M$ y 10 % menos de túnel de viento y CFD) y la lección para quien gestiona presupuestos. Datos comprobados en el resumen oficial de la FIA y en formula1.com.
+- **Real British**: 5 vídeos nuevos (English at Work 20 "Setting an agenda", 6 Minute English sobre ahorro y sobre el coste de la vida, "My Job in F1: Hywel" de Mercedes y Luke Dandy, de la Royal Academy of Engineering).
+- **Quick play**: 14 preguntas nuevas con explicación en castellano (5 phrasal verbs de dinero, 5 de gramática C1 y 4 colocaciones).
+- **Work English**: 10 entradas de presupuestos y control de costes (cost overrun, capex, opex, line item, headroom, ring-fence, audit trail, retention…).
+- **Speaking**: 5 frases de shadowing para reuniones de presupuesto y 2 preguntas nuevas. **Spelling**: 6 palabras.
+
 ## v27 — Electricidad y resiliencia: el apagón británico de 2019
 - **Lectura nueva**: "Forty-Five Minutes in the Dark", sobre el apagón del 9 de agosto de 2019 en Gran Bretaña (rayo, disparo de Hornsea One y Little Barford, deslastre automático de carga y trenes que necesitaron un técnico). Datos comprobados en el informe y la nota de prensa de Ofgem.
 - **Real British**: 5 vídeos nuevos (6 Minute English sobre electricidad, Learning English from the News sobre solar y eólica frente al carbón, National Grid ESO sobre cómo se opera la red, English at Work 36 y "My Job in F1" con Andrew Shovlin, de Mercedes).
