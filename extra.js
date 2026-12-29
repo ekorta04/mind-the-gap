@@ -997,3 +997,106 @@ BANK.spell = BANK.spell.concat([
   {w:"itemise", s:"Please itemise every cost on the invoice.", tip:"British -ise (American: itemize)."},
   {w:"discrepancy", s:"There's a discrepancy between the two reports.", tip:"-ancy at the end, not -ency."}
 ]);
+
+/* ===== Iteración semanal · 29 dic 2026 =====
+   Protección contra incendios y cumplimiento: la reforma británica tras Grenfell (informe Hackitt, Building Safety Act, golden thread). */
+
+/* Real British: 4 vídeos nuevos (IDs vistos en resultados de búsqueda de YouTube) */
+BANK.real = BANK.real.concat([
+  {yt:"eEBc_QB5VIQ", t:"Mental health in the workplace — 6 Minute English", src:"BBC Learning English", topic:"Work", mins:6},
+  {yt:"0VPwGqiWT04", t:"Are you good at complaining? — 6 Minute English", src:"BBC Learning English", topic:"Business", mins:6},
+  {yt:"k53CeS6sGQA", t:"My Job in F1: Katie", src:"Mercedes-AMG F1", topic:"F1"},
+  {yt:"L7Nf0_xoyOk", t:"This is Engineering… by Darren Costello", src:"This is Engineering (Royal Academy of Engineering)", topic:"Engineering"}
+]);
+
+/* Reading: seguridad contra incendios y regulación */
+BANK.reading = BANK.reading.concat([
+ {id:"r-golden-thread", topic:"Engineering", title:"A Thread That Must Not Break", mins:4,
+  body:`On 14 June 2017, a fire broke out in a flat in Grenfell Tower, a residential block in west London. Seventy-two people died, eighteen of them children. Beyond the human tragedy, the disaster raised an uncomfortable question for everyone who designs, builds or maintains buildings: how could a system full of regulations, certificates and inspections have failed so badly?
+
+The government asked Dame Judith Hackitt to review building regulations and fire safety. Her final report, published on 17 May 2018, was blunt: "This is a systemic problem." The rules were overly complex, it was unclear who was responsible for what, and oversight and enforcement were weak. Crucially, she argued that simply adding more prescriptive rules would not tackle the root causes. Instead, she called for an outcomes-based framework overseen by a new regulator. In other words, the emphasis would shift from following a rulebook to taking responsibility for the result.
+
+Many of her ideas became law in the Building Safety Act, which received Royal Assent on 28 April 2022. It created a Building Safety Regulator, set up by the Health and Safety Executive, which since October 2023 has acted as the building control authority for higher-risk buildings: those at least 18 metres tall or with at least seven storeys, and containing at least two residential units. For new projects, the regime is built around three "gateways". The first comes at the planning stage, where a fire statement is required. The second is a hold point before construction begins: starting work without the regulator's approval is an offence. The third comes before anyone moves in, when the regulator checks the evidence, consults the fire and rescue service and, if satisfied, issues a completion certificate.
+
+Running through all of this is a "golden thread" of information, another of Hackitt's recommendations. It starts at the design stage, continues throughout the building's life cycle and must be stored digitally. Once residents move in, the accountable person — the owner or manager — must keep it accurate and up to date, and residents can raise concerns with them directly.
+
+The public inquiry delivered its final report on 4 September 2024, making 58 recommendations, among them a single regulator for the construction industry. The government accepted all of its findings.
+
+For anyone who looks after fire alarms, sprinklers or emergency lighting, the message is uncomfortable but clear. A test certificate that nobody can find, a fire door replaced without a record, a damper that no one remembers changing: each is a small break in the thread. Safety depends not only on what has been installed, but on whether anyone can prove it.`,
+  gloss:{"broke out":"se declaró (un incendio)","blunt":"tajante, sin rodeos","overly complex":"excesivamente complejo","oversight":"supervisión","enforcement":"aplicación (de la ley), control del cumplimiento","prescriptive":"prescriptivo, que dicta exactamente qué hacer","tackle":"abordar, atajar","outcomes-based":"basado en resultados","rulebook":"reglamento, manual de normas","Royal Assent":"sanción real (cuando una ley se aprueba definitivamente)","building control authority":"autoridad de control de la edificación (licencias e inspección)","storeys":"plantas, pisos (BrE; AmE: stories)","hold point":"punto de espera obligatorio: no se sigue sin aprobación","completion certificate":"certificado final de obra","golden thread":"hilo de oro: información completa y actualizada del edificio","life cycle":"ciclo de vida","accountable person":"persona responsable legal del edificio","inquiry":"investigación pública oficial","damper":"compuerta cortafuegos","break in the thread":"ruptura del hilo (aquí: hueco en la información)"},
+  q:[
+   {q:"What did Hackitt identify as the core of the problem?", o:["A shortage of fire-safety rules","A system that was complex, unclear about responsibility and weakly enforced","Poor-quality materials alone","A lack of money for inspections"], a:1, why:"'This is a systemic problem': normas demasiado complejas, responsabilidades poco claras y supervisión débil."},
+   {q:"Why, according to Hackitt, would more prescriptive rules not be enough?", o:["They would be too expensive to write","They would not address the root causes","Builders would refuse to follow them","The regulator could not enforce them"], a:1, why:"'simply adding more prescriptive rules would not tackle the root causes'."},
+   {q:"What happens at the second gateway?", o:["A fire statement is submitted with the planning application","The building is registered after residents move in","The regulator must approve the work before construction starts","The fire and rescue service issues a certificate"], a:2, why:"Gateway 2 es un 'hold point before construction begins': empezar sin aprobación es delito."},
+   {q:"What is the writer's main point in the final paragraph?", o:["Maintenance teams should replace old equipment more often","Keeping reliable records is part of keeping a building safe","Sprinklers matter more than fire doors","Certificates are mostly unnecessary paperwork"], a:1, why:"'Safety depends not only on what has been installed, but on whether anyone can prove it'."}
+  ]}
+]);
+BANK.sources["r-golden-thread"] = [
+  {t:"GOV.UK — Grenfell Tower Inquiry Phase 2 Report: government response (fire on 14 June 2017, 72 lives lost, 18 of them children; report published 4 Sept 2024; 58 recommendations; all findings accepted; single construction regulator)", u:"https://www.gov.uk/government/publications/grenfell-tower-inquiry-phase-2-report-government-response/grenfell-tower-inquiry-phase-2-report-government-response-html"},
+  {t:"GOV.UK — Radical reform of building regulatory system needed, finds Dame Judith Hackitt (17 May 2018): 'This is a systemic problem', outcomes-based framework and new regulator", u:"https://www.gov.uk/government/news/radical-reform-of-building-regulatory-system-needed-finds-dame-judith-hackitt"},
+  {t:"Building a Safer Future — Independent Review of Building Regulations and Fire Safety: Final Report (Hackitt, May 2018)", u:"https://assets.publishing.service.gov.uk/media/5afc50c840f0b622e4844ab4/Building_a_Safer_Future_-_web.pdf"},
+  {t:"GOV.UK — The Building Safety Act (Royal Assent 28 April 2022; Building Safety Regulator; accountable persons; residents' concerns)", u:"https://www.gov.uk/guidance/the-building-safety-act"},
+  {t:"GOV.UK — Buildings included in the new more stringent regulatory regime: factsheet (at least 18 m or 7 storeys and at least two residential units)", u:"https://www.gov.uk/government/publications/building-safety-bill-factsheets/buildings-included-in-the-new-more-stringent-regulatory-regime-factsheet"},
+  {t:"Building Safety Regulator (HSE) — The three gateways to building safety (Gateway 1 planning and fire statement, Gateway 2 hold point before construction, Gateway 3 completion certificate; BSR as building control authority from October 2023)", u:"https://buildingsafety.campaign.gov.uk/wp-content/uploads/sites/157/2023/11/23_039-Building-Control-Authority-Booklet-3.pdf"},
+  {t:"Building Safety Regulator — Understanding the golden thread (Hackitt recommendation, stored digitally, whole life cycle, kept up to date by the Accountable Person)", u:"https://buildingsafety.campaign.gov.uk/building-safety-regulator-making-buildings-safer/building-safety-regulator-news/understanding-the-golden-thread/"}
+];
+
+/* Quick play: phrasal verbs, gramática C1 y colocaciones de cumplimiento y seguridad (con explicación en castellano) */
+BANK.pv = BANK.pv.concat([
+  {s:"The installer tried to ___ the missing fire-stopping, but the inspector spotted it straight away.", o:["cover up","cover over","cover in","cover out"], a:0, why:"cover up = hide a mistake or wrongdoing.", es:"cover up = encubrir, tapar un error o algo irregular. Sustantivo: a cover-up (un encubrimiento)."},
+  {s:"The annual fire risk assessment ___ a few issues with the compartmentation on the third floor.", o:["threw up","threw out","threw in","threw over"], a:0, why:"throw up (BrE) = produce or reveal something unexpected.", es:"throw up = sacar a la luz, revelar (problemas, resultados inesperados). Muy británico en informes."},
+  {s:"For years, residents' complaints were simply ___ by the management company.", o:["brushed aside","brushed up","brushed out","brushed over"], a:0, why:"brush aside = refuse to take seriously.", es:"brush aside = no hacer caso, despachar sin tomarse en serio (quejas, críticas, objeciones)."},
+  {s:"There's no way to ___ the approval stage: starting work without it is an offence.", o:["get round","get over","get through","get by"], a:0, why:"get round (BrE) = avoid or circumvent a rule or problem.", es:"get round = sortear, esquivar (una norma o un obstáculo). AmE: get around."},
+  {s:"Could you ___ your notes from the site walk and circulate them by Friday?", o:["type up","type out","type in","type down"], a:0, why:"type up = produce a typed, tidy version of handwritten notes.", es:"type up = pasar a limpio (a ordenador) unas notas o un acta."}
+]);
+BANK.gram = BANK.gram.concat([
+  {s:"___ the panels been tested properly, the fire might not have spread so quickly.", o:["Had","If","Should","Were"], a:0, why:"Inverted third conditional: Had + subject + past participle.", es:"Had the panels been tested = si los paneles se hubieran probado. Condicional 3 sin 'if', formal."},
+  {s:"It is essential that every change ___ recorded in the building's records.", o:["be","is being","will be","was"], a:0, why:"Subjunctive after 'essential that': base form.", es:"It is essential that it be recorded = es imprescindible que se registre. Subjuntivo: forma base."},
+  {s:"The flats cannot be occupied until the building ___ registered with the regulator.", o:["has been","will be","will have been","is going to be"], a:0, why:"Time clauses (until, when, once) take present tenses, not 'will'.", es:"until it has been registered = hasta que se haya registrado. Tras until/when/once, nunca 'will'."},
+  {s:"No sooner ___ the application than the regulator asked for more evidence.", o:["had we submitted","we had submitted","did we submit","have we submitted"], a:0, why:"No sooner + past perfect inversion + than.", es:"No sooner had we submitted… than = nada más enviarla, nos pidieron… Inversión con past perfect y 'than'."},
+  {s:"Only when the fire doors had been replaced ___ to sign the certificate.", o:["did the inspector agree","the inspector agreed","agreed the inspector","had agreed the inspector"], a:0, why:"Only when + clause → inversion in the main clause.", es:"Only when…, did the inspector agree = solo cuando…, aceptó el inspector. La inversión va en la principal."}
+]);
+BANK.mc = BANK.mc.concat([
+  {s:"Somebody has to ___ responsibility for keeping the records up to date.", o:["take","make","do","give"], a:0, why:"take responsibility (for) = accept that you are in charge.", es:"take responsibility for = asumir la responsabilidad de. Nunca 'make responsibility'."},
+  {s:"Starting work without approval would constitute a criminal ___.", o:["offence","offense","fault","guilt"], a:0, why:"offence is the British spelling (AmE: offense).", es:"offence = delito, infracción. En inglés británico con -ce; 'offense' es americano."},
+  {s:"The inquiry's report ___ a damning verdict on the industry.", o:["delivered","made","said","told"], a:0, why:"deliver a verdict = announce a judgement.", es:"deliver a verdict = emitir un veredicto, un juicio. 'damning' = demoledor."},
+  {s:"We need to bring the emergency lighting ___ to current standards.", o:["up","on","in","over"], a:0, why:"bring something up to standard = improve it until it complies.", es:"bring up to standard/code = adecuar a la normativa, poner al día."},
+  {s:"Fire safety shouldn't be a ___-ticking exercise; it's about real outcomes.", o:["box","square","list","mark"], a:0, why:"box-ticking = doing something just to satisfy formal requirements.", es:"box-ticking = cumplir el expediente, marcar casillas sin pensar en el resultado real."}
+]);
+
+/* Work English: protección contra incendios y cumplimiento normativo */
+BANK.work = BANK.work.concat([
+  {t:"a hold point", m:"a stage at which work must stop until someone gives formal approval", d:["a place to store tools","a break for lunch","a handle on a ladder"], ex:"Concealing the fire-stopping is a hold point: the inspector has to see it first.", es:"hold point = punto de espera: no se puede seguir hasta tener la aprobación."},
+  {t:"the golden thread (of information)", m:"accurate, up-to-date information about a building, kept throughout its life", d:["an expensive cable","a long-service award","a bonus scheme"], ex:"If you swap a fire door, update the golden thread the same day.", es:"golden thread = la información completa y al día del edificio durante toda su vida."},
+  {t:"the accountable person", m:"the person or organisation legally responsible for safety in an occupied building", d:["the cheapest contractor","the person who pays the rent","an insurance broker"], ex:"Any changes to the alarm system must go through the accountable person.", es:"accountable person = responsable legal de la seguridad del edificio en uso."},
+  {t:"a fire strategy", m:"a document explaining how a building is designed to keep people safe in a fire", d:["a plan for a fire drill only","a list of extinguishers to buy","a firefighters' training course"], ex:"Before we move that wall, let's check it against the fire strategy.", es:"fire strategy = estrategia de protección contra incendios del edificio (documento de diseño)."},
+  {t:"compartmentation", m:"dividing a building into fire-resisting sections so that fire cannot spread easily", d:["storing files in drawers","splitting a budget","dividing staff into teams"], ex:"Every new cable route through the wall breaks the compartmentation unless it's sealed.", es:"compartmentation = sectorización de incendios."},
+  {t:"fire-stopping", m:"sealing gaps around pipes and cables where they pass through fire-resisting walls or floors", d:["putting out a fire","cancelling a drill","switching off an alarm"], ex:"The electricians left the fire-stopping for another trade, and nobody did it.", es:"fire-stopping = sellado cortafuegos de pasos de instalaciones."},
+  {t:"a cavity barrier", m:"a material that closes a hidden gap in a wall or façade to stop fire and smoke spreading", d:["a fence round a site","a type of insulation for noise","a dental treatment"], ex:"The survey found cavity barriers missing behind the cladding.", es:"cavity barrier = barrera cortafuegos en cámaras o huecos ocultos (fachadas, falsos techos)."},
+  {t:"a completion certificate", m:"official confirmation that building work complies with the regulations", d:["a training diploma","a final invoice","a delivery note"], ex:"We can't hand over until the completion certificate has been issued.", es:"completion certificate = certificado final de obra o de conformidad."},
+  {t:"remediation (works)", m:"work done to put right defects, especially safety defects", d:["a medical treatment","a team-building day","a pay rise"], ex:"The remediation works will replace the cladding on two elevations.", es:"remediation = obras de subsanación, corrección de defectos (p. ej., de seguridad)."},
+  {t:"box-ticking", m:"doing something only to meet formal requirements, without caring about the real purpose", d:["careful checking","voting in an election","packing for a delivery"], ex:"Our inspections have to find problems, not just be box-ticking.", es:"box-ticking = cumplir el expediente, rellenar casillas sin buscar el objetivo real."}
+]);
+
+/* Speaking: shadowing (reunión de cumplimiento y seguridad) y dos preguntas nuevas */
+BANK.speak.shadow = BANK.speak.shadow.concat([
+  {s:"Before we sign anything off, I'd like to see the evidence for myself.", f:"sign off · see for myself"},
+  {s:"Strictly speaking, that door shouldn't have been replaced without a record.", f:"Strictly speaking · shouldn't have been"},
+  {s:"I take your point, but it's not something we can afford to get wrong.", f:"I take your point · can afford to"},
+  {s:"Can we agree who owns this action, so it doesn't slip through the net?", f:"owns this action · slip through the net"},
+  {s:"If it isn't written down, as far as the regulator's concerned, it didn't happen.", f:"as far as … is concerned"}
+]);
+BANK.speak.prompts = BANK.speak.prompts.concat([
+  {id:"sp-records-gap", part:"Work scenario", level:"C1", q:"During an audit, you discover that several fire doors were replaced last year but there are no records or certificates. Explain the risk to the building owner and propose how to fix it."},
+  {id:"sp-rules-outcomes", part:"Discussion", level:"C1", q:"Some people argue that detailed rules make buildings safer; others say they encourage box-ticking. Which approach do you think works better, and why?"}
+]);
+
+/* Spelling */
+BANK.spell = BANK.spell.concat([
+  {w:"inquiry", s:"The public inquiry published its final report in 2024.", tip:"BrE: 'inquiry' for an official investigation, 'enquiry' for a question."},
+  {w:"compartmentation", s:"Poor compartmentation lets smoke spread.", tip:"compart + ment + ation: three t's, and -ment- in the middle."},
+  {w:"accountability", s:"The new regime is about accountability.", tip:"double c, and -ability, not -ibility."},
+  {w:"occupancy", s:"The building cannot be used until occupancy is approved.", tip:"double c, single p; -ancy, not -ency."},
+  {w:"negligence", s:"The report found evidence of negligence.", tip:"neg-li-gence: -gence, not -gance."},
+  {w:"regulatory", s:"It was a complete regulatory overhaul.", tip:"regul + atory: -atory, not -atary."}
+]);

@@ -1,5 +1,12 @@
 # CHANGELOG · Mind the Gap
 
+## v29 — Protección contra incendios: la reforma británica tras Grenfell
+- **Lectura nueva**: "A Thread That Must Not Break", sobre el informe Hackitt (17/05/2018, «This is a systemic problem»), la Building Safety Act (sanción real el 28/04/2022), el Building Safety Regulator y sus tres gateways para edificios de alto riesgo (18 m o 7 plantas), el golden thread de información y el informe final de la investigación de Grenfell (04/09/2024, 58 recomendaciones). Datos comprobados en GOV.UK y en las guías oficiales del Building Safety Regulator (HSE).
+- **Real British**: 4 vídeos nuevos (6 Minute English sobre salud mental en el trabajo y sobre cómo quejarse, "My Job in F1: Katie" de Mercedes y "This is Engineering" con Darren Costello, de la Royal Academy of Engineering).
+- **Quick play**: 15 preguntas nuevas con explicación en castellano (5 phrasal verbs, 5 de gramática C1 con inversión y subjuntivo, 5 colocaciones).
+- **Work English**: 10 entradas de protección contra incendios y cumplimiento (hold point, golden thread, accountable person, fire strategy, compartmentation, fire-stopping, cavity barrier…).
+- **Speaking**: 5 frases de shadowing para reuniones de cumplimiento y 2 preguntas nuevas. **Spelling**: 6 palabras.
+
 ## v28 — Negocios y F1: el límite presupuestario de la Fórmula 1
 - **Lectura nueva**: "The Price of Speed", sobre el cost cap de la F1 (anuncio en 2019, 145 M$ en 2021, 135 M$ desde 2023, 215 M$ en 2026), el exceso de Red Bull en 2021 (1,6 %, multa de 7 M$ y 10 % menos de túnel de viento y CFD) y la lección para quien gestiona presupuestos. Datos comprobados en el resumen oficial de la FIA y en formula1.com.
 - **Real British**: 5 vídeos nuevos (English at Work 20 "Setting an agenda", 6 Minute English sobre ahorro y sobre el coste de la vida, "My Job in F1: Hywel" de Mercedes y Luke Dandy, de la Royal Academy of Engineering).
